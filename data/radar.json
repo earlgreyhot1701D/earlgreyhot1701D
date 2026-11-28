@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "window_days": 10,
  "repos": [
   {
@@ -55,18 +55,32 @@
  ],
  "devto_posts": [
   {
+   "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
+   "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
+   "date": "2026-11-28",
+   "reactions": 11,
+   "comments": 1
+  },
+  {
+   "title": "Two Sisters Tinctures, Now in Motion: An AI Ad Made with Migoo",
+   "url": "https://dev.to/earlgreyhot1701d/two-sisters-tinctures-now-in-motion-an-ai-ad-made-with-migoo-3lo7",
+   "date": "2026-11-28",
+   "reactions": 24,
+   "comments": 4
+  },
+  {
    "title": "Lazy Senior Dev Mode Made My App Smaller. Was It Better?",
    "url": "https://dev.to/necoz/lazy-senior-dev-mode-made-my-app-smaller-was-it-better-90i",
    "date": "2026-11-25",
-   "reactions": 78,
-   "comments": 19
+   "reactions": 83,
+   "comments": 25
   },
   {
    "title": "Dead Keys: I Brought Back the Typing Games. Kiro Did the Heavy Lifting.",
    "url": "https://dev.to/earlgreyhot1701d/dead-keys-i-brought-back-the-typing-games-kiro-did-the-heavy-lifting-5gc2",
    "date": "2026-11-21",
    "reactions": 105,
-   "comments": 68
+   "comments": 71
   }
  ]
 }

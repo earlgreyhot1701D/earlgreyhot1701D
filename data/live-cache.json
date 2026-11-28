@@ -1,35 +1,35 @@
 {
- "dev_posts": 68,
- "dev_reactions": 1504,
+ "dev_posts": 70,
+ "dev_reactions": 1544,
  "latest": [
+  {
+   "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
+   "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
+   "slug": "formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
+   "date": "Nov 28",
+   "reactions": 11,
+   "comments": 1
+  },
+  {
+   "title": "Two Sisters Tinctures, Now in Motion: An AI Ad Made with Migoo",
+   "url": "https://dev.to/earlgreyhot1701d/two-sisters-tinctures-now-in-motion-an-ai-ad-made-with-migoo-3lo7",
+   "slug": "two-sisters-tinctures-now-in-motion-an-ai-ad-made-with-migoo-3lo7",
+   "date": "Nov 28",
+   "reactions": 24,
+   "comments": 4
+  },
   {
    "title": "Lazy Senior Dev Mode Made My App Smaller. Was It Better?",
    "url": "https://dev.to/necoz/lazy-senior-dev-mode-made-my-app-smaller-was-it-better-90i",
    "slug": "lazy-senior-dev-mode-made-my-app-smaller-was-it-better-90i",
    "date": "Nov 25",
-   "reactions": 78,
-   "comments": 19
-  },
-  {
-   "title": "Dead Keys: I Brought Back the Typing Games. Kiro Did the Heavy Lifting.",
-   "url": "https://dev.to/earlgreyhot1701d/dead-keys-i-brought-back-the-typing-games-kiro-did-the-heavy-lifting-5gc2",
-   "slug": "dead-keys-i-brought-back-the-typing-games-kiro-did-the-heavy-lifting-5gc2",
-   "date": "Nov 21",
-   "reactions": 105,
-   "comments": 68
-  },
-  {
-   "title": "Ghost Rovers: I Called 12 Machines NASA Left Behind. One Picked Up.",
-   "url": "https://dev.to/earlgreyhot1701d/ghost-rovers-i-called-12-machines-nasa-left-behind-one-picked-up-2575",
-   "slug": "ghost-rovers-i-called-12-machines-nasa-left-behind-one-picked-up-2575",
-   "date": "Nov 15",
-   "reactions": 85,
-   "comments": 50
+   "reactions": 83,
+   "comments": 25
   }
  ],
  "public_repos": 81,
- "followers": 15,
- "contrib_total": 2060,
+ "followers": 14,
+ "contrib_total": 2088,
  "contrib_weeks": [
   [
    2,
@@ -497,7 +497,7 @@
    1,
    1,
    1,
-   1
+   2
   ],
   [
    2,
@@ -505,10 +505,11 @@
    1,
    1,
    0,
-   0
+   0,
+   1
   ]
  ],
- "fetched_at": "2026-11-27",
+ "fetched_at": "2026-11-28",
  "contrib_peak": {
   "date": "2026-05-02",
   "count": 212
