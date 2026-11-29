@@ -1,45 +1,36 @@
 {
  "dev_posts": 70,
- "dev_reactions": 1544,
+ "dev_reactions": 1579,
  "latest": [
   {
    "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
    "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
    "slug": "formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
    "date": "Nov 28",
-   "reactions": 11,
-   "comments": 1
+   "reactions": 40,
+   "comments": 17
   },
   {
    "title": "Two Sisters Tinctures, Now in Motion: An AI Ad Made with Migoo",
    "url": "https://dev.to/earlgreyhot1701d/two-sisters-tinctures-now-in-motion-an-ai-ad-made-with-migoo-3lo7",
    "slug": "two-sisters-tinctures-now-in-motion-an-ai-ad-made-with-migoo-3lo7",
    "date": "Nov 28",
-   "reactions": 24,
-   "comments": 4
+   "reactions": 26,
+   "comments": 6
   },
   {
    "title": "Lazy Senior Dev Mode Made My App Smaller. Was It Better?",
    "url": "https://dev.to/necoz/lazy-senior-dev-mode-made-my-app-smaller-was-it-better-90i",
    "slug": "lazy-senior-dev-mode-made-my-app-smaller-was-it-better-90i",
    "date": "Nov 25",
-   "reactions": 83,
-   "comments": 25
+   "reactions": 87,
+   "comments": 32
   }
  ],
  "public_repos": 81,
  "followers": 14,
  "contrib_total": 2088,
  "contrib_weeks": [
-  [
-   2,
-   1,
-   0,
-   1,
-   1,
-   1,
-   0
-  ],
   [
    0,
    2,
@@ -507,16 +498,18 @@
    0,
    0,
    1
+  ],
+  [
+   0
   ]
  ],
- "fetched_at": "2026-11-28",
+ "fetched_at": "2026-11-29",
  "contrib_peak": {
   "date": "2026-05-02",
   "count": 212
  },
  "contrib_longest_streak": 9,
  "contrib_week_starts": [
-  "2025-11-23",
   "2025-11-30",
   "2025-12-07",
   "2025-12-14",
@@ -568,7 +561,8 @@
   "2026-11-01",
   "2026-11-08",
   "2026-11-15",
-  "2026-11-22"
+  "2026-11-22",
+  "2026-11-29"
  ],
  "topic_worlds": []
 }
