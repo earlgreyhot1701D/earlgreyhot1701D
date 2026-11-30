@@ -8,7 +8,7 @@
    "slug": "formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
    "date": "Nov 28",
    "reactions": 40,
-   "comments": 17
+   "comments": 19
   },
   {
    "title": "Two Sisters Tinctures, Now in Motion: An AI Ad Made with Migoo",
@@ -29,7 +29,7 @@
  ],
  "public_repos": 81,
  "followers": 14,
- "contrib_total": 2088,
+ "contrib_total": 2044,
  "contrib_weeks": [
   [
    0,
@@ -500,10 +500,11 @@
    1
   ],
   [
+   0,
    0
   ]
  ],
- "fetched_at": "2026-11-29",
+ "fetched_at": "2026-11-30",
  "contrib_peak": {
   "date": "2026-05-02",
   "count": 212

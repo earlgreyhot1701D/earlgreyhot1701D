@@ -29,10 +29,6 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 
 <img src="assets/h-drydock.svg" width="100%" alt="04 In Drydock (In Progress)">
 
-<a href="https://github.com/earlgreyhot1701D/dead-keys"><img src="assets/mission-deadkeys.svg" width="100%" alt="In drydock: Dead Keys. A typing game, back from the dead. In 2000, almost half of US high school grads took a typing class. By 2019 it was 2.5%. Dead Keys rebuilds the 1980s typing games I grew up on as a trainer that notices which keys you miss and drills them. It picks up where Office Keys left off."></a>
-
-<p align="center">🟡 <a href="https://dead-keys.vercel.app"><b>Play it</b></a> · <a href="https://github.com/earlgreyhot1701D/dead-keys"><b>Repo</b></a> · <a href="https://github.com/earlgreyhot1701D/dead-keys/blob/main/docs/prd.md">PRD</a> · <a href="https://dev.to/earlgreyhot1701d/dead-keys-i-brought-back-the-typing-games-kiro-did-the-heavy-lifting-5gc2">The story</a> · <a href="https://github.com/earlgreyhot1701D/office-keys">Office Keys, its predecessor</a></p>
-
 <a href="https://dev.to/earlgreyhot1701d"><img src="assets/mission-iris.svg" width="100%" alt="In drydock: Iris Clew. Every comment deserves a reply. Iris makes sure none slip. An agent that keeps track of comments across my dev.to posts and helps reshape each piece for X, daily.dev, and AWS Builder. It asks me for what only I know and learns from my decisions. I still write every reply myself."></a>
 
 <p align="center">🟡 <a href="https://dev.to/earlgreyhot1701d"><b>Follow the build on dev.to</b></a> · Running on <a href="https://shako.dev"><b>Shako</b></a> · Repo coming soon</p>
@@ -40,8 +36,8 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 <img src="assets/h-fleet.svg" width="100%" alt="05 Active Fleet (Projects)">
 
 <p align="center">
+<a href="https://dead-keys.vercel.app"><img src="assets/card-dead-keys.svg" width="49%" alt="Dead Keys, Typing Trainer: Almost half of US grads took typing in 2000. By 2019, 2.5%. Dead Keys brings back the 1980s typing games and drills the keys you miss."></a>
 <a href="https://earlgreyhot1701d.github.io/ghost-rovers/"><img src="assets/card-ghost-rovers.svg" width="49%" alt="Ghost Rovers, Kids&#x27; Space Console: 12 machines are still on the Moon and Mars. Only 1 still answers. A 1969 Mission Control console where kids radio what NASA left behind."></a>
-<a href="https://github.com/earlgreyhot1701D/observator-clew"><img src="assets/card-observator.svg" width="49%" alt="Observator Clew, Estate Watch: Creating is becoming nearly free. Maintaining never did. Watches my GitHub estate and learns when not to bother me. Mk II of Daybreak."></a>
 <a href="https://two-sisters-tinctures.onrender.com/"><img src="assets/card-two-sisters.svg" width="49%" alt="Two Sisters Tinctures, Built for My Sister: My little sister is my skincare product whisperer. So I built her a shelf that sorts morning and evening order and flags what shouldn&#x27;t layer."></a>
 <a href="https://clewdirective.com"><img src="assets/card-clew-directive.svg" width="49%" alt="Clew Directive, AI Learning Paths: Four questions. A personalized path from verified free resources. A PDF you keep forever. No signup, no data stored."></a>
 <a href="https://readme-clew-2.vercel.app"><img src="assets/card-readme-clew-2.svg" width="49%" alt="README Clew 2, README Audit: READMEs drift. Paste a repo, get a claim ledger: every checkable README line, what the code says, and who decided."></a>
@@ -59,6 +55,7 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 | [Lumen Clew](https://github.com/earlgreyhot1701D/lumen-clew) | Code health scanner. Awareness, not shame | 🟢 [Live](https://lumenclew.lovable.app) |
 | [Ariadne Clew](https://github.com/earlgreyhot1701D/Ariadne-Clew) | Turns messy LLM chat sessions into preserved reasoning | 🔵 |
 | [Heimdall](https://github.com/earlgreyhot1701D/heimdall) | Tests whether an AI gateway's access controls actually hold. Evidence for a [sponsored dev.to piece](https://dev.to/earlgreyhot1701d/gating-access-with-bifrost-nine-calls-three-refusals-one-trap-46h4) | 🔵 |
+| [Observator Clew](https://github.com/earlgreyhot1701D/observator-clew) | Creating is becoming nearly free. Maintaining never did. Watches my GitHub estate and learns when not to bother me. Mk II of Daybreak. AI Tinkerers, Sep 2026 | 🔵 |
 | [Daybreak](https://github.com/earlgreyhot1701D/daybreak) | Always-on AWS agent that tracked everything I ship. Mk I of Observator | 🔵 |
 | [Hermes Clew](https://github.com/earlgreyhot1701D/hermes-clew) | Agent readiness scanner, the proof of concept that became Agentis Lux | 🔵 |
 | [Anton Clew](https://github.com/earlgreyhot1701D/anton-clew) | Policy CLI that classifies AI file changes as DENY, NEEDS_APPROVAL, or ALLOW | 🔵 |
@@ -142,9 +139,9 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 
 <img src="assets/h-sensors.svg" width="100%" alt="09 Ship's Sensors (GitHub Stats)">
 
-<img src="assets/stats.svg" width="100%" alt="Ship&#x27;s sensors: 81 public repos, 70 DEV posts, 1579 DEV reactions, 2088 contributions this year">
+<img src="assets/stats.svg" width="100%" alt="Ship&#x27;s sensors: 81 public repos, 70 DEV posts, 1579 DEV reactions, 2044 contributions this year">
 
-<img src="assets/starchart.svg" width="100%" alt="Star chart: one star per day of GitHub contributions over the last year, 2088 in total">
+<img src="assets/starchart.svg" width="100%" alt="Star chart: one star per day of GitHub contributions over the last year, 2044 in total">
 
 <img src="assets/h-orders.svg" width="100%" alt="10 Standing Orders (How I Work)">
 
@@ -168,4 +165,4 @@ I don't write code from scratch. I give creative direction and validation: AI to
 
 <img src="assets/footer.svg" width="100%" alt="End transmission. AI assisted. Human approved. Powered by NLP.">
 
-<sub>This page redraws itself daily from the DEV and GitHub APIs. Last sensor sweep: 2026-11-29.</sub>
+<sub>This page redraws itself daily from the DEV and GitHub APIs. Last sensor sweep: 2026-11-30.</sub>
