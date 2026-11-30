@@ -29,10 +29,6 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 
 <img src="assets/h-drydock.svg" width="100%" alt="04 In Drydock (In Progress)">
 
-<a href="https://github.com/earlgreyhot1701D/dead-keys"><img src="assets/mission-deadkeys.svg" width="100%" alt="{{alt_deadkeys}}"></a>
-
-<p align="center">🟡 <a href="https://dead-keys.vercel.app"><b>Play it</b></a> · <a href="https://github.com/earlgreyhot1701D/dead-keys"><b>Repo</b></a> · <a href="https://github.com/earlgreyhot1701D/dead-keys/blob/main/docs/prd.md">PRD</a> · <a href="https://dev.to/earlgreyhot1701d/dead-keys-i-brought-back-the-typing-games-kiro-did-the-heavy-lifting-5gc2">The story</a> · <a href="https://github.com/earlgreyhot1701D/office-keys">Office Keys, its predecessor</a></p>
-
 <a href="https://dev.to/earlgreyhot1701d"><img src="assets/mission-iris.svg" width="100%" alt="{{alt_iris}}"></a>
 
 <p align="center">🟡 <a href="https://dev.to/earlgreyhot1701d"><b>Follow the build on dev.to</b></a> · Running on <a href="https://shako.dev"><b>Shako</b></a> · Repo coming soon</p>
@@ -52,6 +48,7 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 | [Lumen Clew](https://github.com/earlgreyhot1701D/lumen-clew) | Code health scanner. Awareness, not shame | 🟢 [Live](https://lumenclew.lovable.app) |
 | [Ariadne Clew](https://github.com/earlgreyhot1701D/Ariadne-Clew) | Turns messy LLM chat sessions into preserved reasoning | 🔵 |
 | [Heimdall](https://github.com/earlgreyhot1701D/heimdall) | Tests whether an AI gateway's access controls actually hold. Evidence for a [sponsored dev.to piece](https://dev.to/earlgreyhot1701d/gating-access-with-bifrost-nine-calls-three-refusals-one-trap-46h4) | 🔵 |
+| [Observator Clew](https://github.com/earlgreyhot1701D/observator-clew) | Creating is becoming nearly free. Maintaining never did. Watches my GitHub estate and learns when not to bother me. Mk II of Daybreak. AI Tinkerers, Sep 2026 | 🔵 |
 | [Daybreak](https://github.com/earlgreyhot1701D/daybreak) | Always-on AWS agent that tracked everything I ship. Mk I of Observator | 🔵 |
 | [Hermes Clew](https://github.com/earlgreyhot1701D/hermes-clew) | Agent readiness scanner, the proof of concept that became Agentis Lux | 🔵 |
 | [Anton Clew](https://github.com/earlgreyhot1701D/anton-clew) | Policy CLI that classifies AI file changes as DENY, NEEDS_APPROVAL, or ALLOW | 🔵 |
