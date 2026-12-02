@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "window_days": 10,
  "repos": [
   {
    "repo": "Clew-Labs",
    "created": "2026-05-02",
-   "pushed": "2026-11-29",
+   "pushed": "2026-12-01",
    "description": "Clew Labs is the editorial home for L. Cordero and the Clew Suite of AI-assisted developer tools. Tools that help systems explain themselves. From courtroom to codebase. Built static, deployed on Replit.",
    "homepage": "https://clewlabs.org/",
    "topics": [],
@@ -48,29 +48,22 @@
    "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
    "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
    "date": "2026-11-28",
-   "reactions": 45,
-   "comments": 27
+   "reactions": 65,
+   "comments": 35
   },
   {
    "title": "Two Sisters Tinctures, Now in Motion: An AI Ad Made with Migoo",
    "url": "https://dev.to/earlgreyhot1701d/two-sisters-tinctures-now-in-motion-an-ai-ad-made-with-migoo-3lo7",
    "date": "2026-11-28",
-   "reactions": 26,
+   "reactions": 28,
    "comments": 6
   },
   {
    "title": "Lazy Senior Dev Mode Made My App Smaller. Was It Better?",
    "url": "https://dev.to/necoz/lazy-senior-dev-mode-made-my-app-smaller-was-it-better-90i",
    "date": "2026-11-25",
-   "reactions": 89,
-   "comments": 34
-  },
-  {
-   "title": "Dead Keys: I Brought Back the Typing Games. Kiro Did the Heavy Lifting.",
-   "url": "https://dev.to/earlgreyhot1701d/dead-keys-i-brought-back-the-typing-games-kiro-did-the-heavy-lifting-5gc2",
-   "date": "2026-11-21",
-   "reactions": 105,
-   "comments": 71
+   "reactions": 90,
+   "comments": 36
   }
  ]
 }
