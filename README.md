@@ -107,11 +107,11 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 
 <img src="assets/h-transmissions.svg" width="100%" alt="08 Transmissions from DEV (Writing)">
 
-<a href="https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5"><img src="assets/post-1.svg" width="100%" alt="DEV post: Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It&#x27;s 255."></a>
+<a href="https://dev.to/earlgreyhot1701d/blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d"><img src="assets/post-1.svg" width="100%" alt="DEV post: Blunt Instrument, On Purpose: CodeNewbie&#x27;s Podcast Has Me Thinking!"></a>
 
-<a href="https://dev.to/earlgreyhot1701d/two-sisters-tinctures-now-in-motion-an-ai-ad-made-with-migoo-3lo7"><img src="assets/post-2.svg" width="100%" alt="DEV post: Two Sisters Tinctures, Now in Motion: An AI Ad Made with Migoo"></a>
+<a href="https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5"><img src="assets/post-2.svg" width="100%" alt="DEV post: Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It&#x27;s 255."></a>
 
-<a href="https://dev.to/necoz/lazy-senior-dev-mode-made-my-app-smaller-was-it-better-90i"><img src="assets/post-3.svg" width="100%" alt="DEV post: Lazy Senior Dev Mode Made My App Smaller. Was It Better?"></a>
+<a href="https://dev.to/earlgreyhot1701d/two-sisters-tinctures-now-in-motion-an-ai-ad-made-with-migoo-3lo7"><img src="assets/post-3.svg" width="100%" alt="DEV post: Two Sisters Tinctures, Now in Motion: An AI Ad Made with Migoo"></a>
 
 💎 **8 Community Gems.** Gems are DEV's human-curated picks. Trusted curators hand out a limited number each day to spotlight work they think deserves a wider audience. No algorithm, just people with taste.
 
@@ -139,7 +139,7 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 
 <img src="assets/h-sensors.svg" width="100%" alt="09 Ship's Sensors (GitHub Stats)">
 
-<img src="assets/stats.svg" width="100%" alt="Ship&#x27;s sensors: 81 public repos, 70 DEV posts, 1613 DEV reactions, 2046 contributions this year">
+<img src="assets/stats.svg" width="100%" alt="Ship&#x27;s sensors: 81 public repos, 71 DEV posts, 1641 DEV reactions, 2046 contributions this year">
 
 <img src="assets/starchart.svg" width="100%" alt="Star chart: one star per day of GitHub contributions over the last year, 2046 in total">
 
@@ -165,4 +165,4 @@ I don't write code from scratch. I give creative direction and validation: AI to
 
 <img src="assets/footer.svg" width="100%" alt="End transmission. AI assisted. Human approved. Powered by NLP.">
 
-<sub>This page redraws itself daily from the DEV and GitHub APIs. Last sensor sweep: 2026-12-02.</sub>
+<sub>This page redraws itself daily from the DEV and GitHub APIs. Last sensor sweep: 2026-12-03.</sub>
