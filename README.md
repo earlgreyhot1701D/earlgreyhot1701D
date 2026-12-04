@@ -139,7 +139,7 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 
 <img src="assets/h-sensors.svg" width="100%" alt="09 Ship's Sensors (GitHub Stats)">
 
-<img src="assets/stats.svg" width="100%" alt="Ship&#x27;s sensors: 81 public repos, 71 DEV posts, 1641 DEV reactions, 2046 contributions this year">
+<img src="assets/stats.svg" width="100%" alt="Ship&#x27;s sensors: 81 public repos, 71 DEV posts, 1649 DEV reactions, 2046 contributions this year">
 
 <img src="assets/starchart.svg" width="100%" alt="Star chart: one star per day of GitHub contributions over the last year, 2046 in total">
 
@@ -165,4 +165,4 @@ I don't write code from scratch. I give creative direction and validation: AI to
 
 <img src="assets/footer.svg" width="100%" alt="End transmission. AI assisted. Human approved. Powered by NLP.">
 
-<sub>This page redraws itself daily from the DEV and GitHub APIs. Last sensor sweep: 2026-12-03.</sub>
+<sub>This page redraws itself daily from the DEV and GitHub APIs. Last sensor sweep: 2026-12-04.</sub>

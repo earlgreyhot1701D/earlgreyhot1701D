@@ -1,22 +1,22 @@
 {
  "dev_posts": 71,
- "dev_reactions": 1641,
+ "dev_reactions": 1649,
  "latest": [
   {
    "title": "Blunt Instrument, On Purpose: CodeNewbie's Podcast Has Me Thinking!",
    "url": "https://dev.to/earlgreyhot1701d/blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d",
    "slug": "blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d",
    "date": "Dec 3",
-   "reactions": 20,
-   "comments": 2
+   "reactions": 26,
+   "comments": 5
   },
   {
    "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
    "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
    "slug": "formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
    "date": "Nov 28",
-   "reactions": 75,
-   "comments": 38
+   "reactions": 77,
+   "comments": 40
   },
   {
    "title": "Two Sisters Tinctures, Now in Motion: An AI Ad Made with Migoo",
@@ -504,10 +504,11 @@
    0,
    1,
    0,
+   0,
    0
   ]
  ],
- "fetched_at": "2026-12-03",
+ "fetched_at": "2026-12-04",
  "contrib_peak": {
   "date": "2026-05-02",
   "count": 212
