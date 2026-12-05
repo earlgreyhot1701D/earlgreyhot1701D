@@ -1,6 +1,6 @@
 {
  "dev_posts": 71,
- "dev_reactions": 1649,
+ "dev_reactions": 1650,
  "latest": [
   {
    "title": "Blunt Instrument, On Purpose: CodeNewbie's Podcast Has Me Thinking!",
@@ -8,7 +8,7 @@
    "slug": "blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d",
    "date": "Dec 3",
    "reactions": 26,
-   "comments": 5
+   "comments": 7
   },
   {
    "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
@@ -505,10 +505,11 @@
    1,
    0,
    0,
+   0,
    0
   ]
  ],
- "fetched_at": "2026-12-04",
+ "fetched_at": "2026-12-05",
  "contrib_peak": {
   "date": "2026-05-02",
   "count": 212
