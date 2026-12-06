@@ -1,13 +1,21 @@
 {
- "dev_posts": 71,
- "dev_reactions": 1650,
+ "dev_posts": 72,
+ "dev_reactions": 1671,
  "latest": [
+  {
+   "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
+   "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
+   "slug": "should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
+   "date": "Dec 6",
+   "reactions": 20,
+   "comments": 1
+  },
   {
    "title": "Blunt Instrument, On Purpose: CodeNewbie's Podcast Has Me Thinking!",
    "url": "https://dev.to/earlgreyhot1701d/blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d",
    "slug": "blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d",
    "date": "Dec 3",
-   "reactions": 26,
+   "reactions": 27,
    "comments": 7
   },
   {
@@ -17,29 +25,12 @@
    "date": "Nov 28",
    "reactions": 77,
    "comments": 40
-  },
-  {
-   "title": "Two Sisters Tinctures, Now in Motion: An AI Ad Made with Migoo",
-   "url": "https://dev.to/earlgreyhot1701d/two-sisters-tinctures-now-in-motion-an-ai-ad-made-with-migoo-3lo7",
-   "slug": "two-sisters-tinctures-now-in-motion-an-ai-ad-made-with-migoo-3lo7",
-   "date": "Nov 28",
-   "reactions": 30,
-   "comments": 6
   }
  ],
  "public_repos": 81,
  "followers": 14,
  "contrib_total": 2046,
  "contrib_weeks": [
-  [
-   0,
-   2,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
   [
    2,
    0,
@@ -507,16 +498,18 @@
    0,
    0,
    0
+  ],
+  [
+   0
   ]
  ],
- "fetched_at": "2026-12-05",
+ "fetched_at": "2026-12-06",
  "contrib_peak": {
   "date": "2026-05-02",
   "count": 212
  },
  "contrib_longest_streak": 9,
  "contrib_week_starts": [
-  "2025-11-30",
   "2025-12-07",
   "2025-12-14",
   "2025-12-21",
@@ -568,7 +561,8 @@
   "2026-11-08",
   "2026-11-15",
   "2026-11-22",
-  "2026-11-29"
+  "2026-11-29",
+  "2026-12-06"
  ],
  "topic_worlds": []
 }
