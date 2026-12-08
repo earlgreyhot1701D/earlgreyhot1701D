@@ -1,22 +1,22 @@
 {
  "dev_posts": 72,
- "dev_reactions": 1671,
+ "dev_reactions": 1717,
  "latest": [
   {
    "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
    "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
    "slug": "should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
    "date": "Dec 6",
-   "reactions": 20,
-   "comments": 1
+   "reactions": 63,
+   "comments": 25
   },
   {
    "title": "Blunt Instrument, On Purpose: CodeNewbie's Podcast Has Me Thinking!",
    "url": "https://dev.to/earlgreyhot1701d/blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d",
    "slug": "blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d",
    "date": "Dec 3",
-   "reactions": 27,
-   "comments": 7
+   "reactions": 29,
+   "comments": 8
   },
   {
    "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
@@ -29,7 +29,7 @@
  ],
  "public_repos": 81,
  "followers": 14,
- "contrib_total": 2046,
+ "contrib_total": 2023,
  "contrib_weeks": [
   [
    2,
@@ -500,10 +500,12 @@
    0
   ],
   [
+   1,
+   0,
    0
   ]
  ],
- "fetched_at": "2026-12-06",
+ "fetched_at": "2026-12-08",
  "contrib_peak": {
   "date": "2026-05-02",
   "count": 212
