@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "window_days": 10,
  "repos": [
   {
    "repo": "Clew-Labs",
    "created": "2026-05-02",
-   "pushed": "2026-12-09",
+   "pushed": "2026-12-10",
    "description": "Clew Labs is the editorial home for L. Cordero and the Clew Suite of AI-assisted developer tools. Tools that help systems explain themselves. From courtroom to codebase. Built static, deployed on Replit.",
    "homepage": "https://clewlabs.org/",
    "topics": [],
@@ -18,8 +18,8 @@
    "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
    "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
    "date": "2026-12-06",
-   "reactions": 100,
-   "comments": 64
+   "reactions": 102,
+   "comments": 78
   },
   {
    "title": "Blunt Instrument, On Purpose: CodeNewbie's Podcast Has Me Thinking!",
