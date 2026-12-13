@@ -308,6 +308,18 @@
       "date": "2026-11-14",
       "status": "shipped",
       "repo": "ghost-rovers"
+    },
+    {
+      "name": "Not Quite",
+      "date": "2026-12-11",
+      "status": "shipped",
+      "repo": "not-quite"
+    },
+    {
+      "name": "Avanti Clew",
+      "date": "2026-12-12",
+      "status": "building",
+      "repo": "avanti-clew"
     }
   ]
 }
