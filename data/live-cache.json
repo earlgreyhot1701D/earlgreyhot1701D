@@ -1,14 +1,14 @@
 {
  "dev_posts": 72,
- "dev_reactions": 1765,
+ "dev_reactions": 1766,
  "latest": [
   {
    "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
    "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
    "slug": "should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
    "date": "Dec 6",
-   "reactions": 106,
-   "comments": 83
+   "reactions": 107,
+   "comments": 84
   },
   {
    "title": "Blunt Instrument, On Purpose: CodeNewbie's Podcast Has Me Thinking!",
@@ -27,19 +27,10 @@
    "comments": 40
   }
  ],
- "public_repos": 81,
- "followers": 14,
- "contrib_total": 2031,
+ "public_repos": 83,
+ "followers": 15,
+ "contrib_total": 2059,
  "contrib_weeks": [
-  [
-   2,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
   [
    0,
    1,
@@ -506,17 +497,19 @@
    0,
    1,
    0,
-   1
+   3
+  ],
+  [
+   0
   ]
  ],
- "fetched_at": "2026-12-12",
+ "fetched_at": "2026-12-13",
  "contrib_peak": {
   "date": "2026-05-02",
   "count": 212
  },
  "contrib_longest_streak": 9,
  "contrib_week_starts": [
-  "2025-12-07",
   "2025-12-14",
   "2025-12-21",
   "2025-12-28",
@@ -568,7 +561,8 @@
   "2026-11-15",
   "2026-11-22",
   "2026-11-29",
-  "2026-12-06"
+  "2026-12-06",
+  "2026-12-13"
  ],
  "topic_worlds": []
 }
