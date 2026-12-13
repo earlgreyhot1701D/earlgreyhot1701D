@@ -52,6 +52,8 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 
 | Vessel | Mission | Status |
 |---|---|---|
+| [Not Quite](https://github.com/earlgreyhot1701D/not-quite) 🎁 | Got a gift that's not quite right? Tracks return deadlines so you don't miss the window. Photo reading is simulated in v1, and says so. Merry Shipmas 2026 | 🟢 [Live](https://not-quite.vercel.app) |
+| [Avanti Clew](https://github.com/earlgreyhot1701D/avanti-clew) | Always-on-top desktop tracker that reads one project status file. Counted percent, never guessed. Read only, no network | 🟡 |
 | [Lumen Clew](https://github.com/earlgreyhot1701D/lumen-clew) | Code health scanner. Awareness, not shame | 🟢 [Live](https://lumenclew.lovable.app) |
 | [Ariadne Clew](https://github.com/earlgreyhot1701D/Ariadne-Clew) | Turns messy LLM chat sessions into preserved reasoning | 🔵 |
 | [Heimdall](https://github.com/earlgreyhot1701D/heimdall) | Tests whether an AI gateway's access controls actually hold. Evidence for a [sponsored dev.to piece](https://dev.to/earlgreyhot1701d/gating-access-with-bifrost-nine-calls-three-refusals-one-trap-46h4) | 🔵 |
@@ -107,11 +109,11 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 
 <img src="assets/h-transmissions.svg" width="100%" alt="08 Transmissions from DEV (Writing)">
 
-<a href="https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj"><img src="assets/post-1.svg" width="100%" alt="DEV post: Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts."></a>
+<a href="https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk"><img src="assets/post-1.svg" width="100%" alt="DEV post: The Keynote Had Me at Hello"></a>
 
-<a href="https://dev.to/earlgreyhot1701d/blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d"><img src="assets/post-2.svg" width="100%" alt="DEV post: Blunt Instrument, On Purpose: CodeNewbie&#x27;s Podcast Has Me Thinking!"></a>
+<a href="https://dev.to/necoz/are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj"><img src="assets/post-2.svg" width="100%" alt="DEV post: Are We There Yet? A Pizza Tracker for My Builds."></a>
 
-<a href="https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5"><img src="assets/post-3.svg" width="100%" alt="DEV post: Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It&#x27;s 255."></a>
+<a href="https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj"><img src="assets/post-3.svg" width="100%" alt="DEV post: Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts."></a>
 
 💎 **8 Community Gems.** Gems are DEV's human-curated picks. Trusted curators hand out a limited number each day to spotlight work they think deserves a wider audience. No algorithm, just people with taste.
 
@@ -139,9 +141,9 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 
 <img src="assets/h-sensors.svg" width="100%" alt="09 Ship's Sensors (GitHub Stats)">
 
-<img src="assets/stats.svg" width="100%" alt="Ship&#x27;s sensors: 83 public repos, 72 DEV posts, 1766 DEV reactions, 2059 contributions this year">
+<img src="assets/stats.svg" width="100%" alt="Ship&#x27;s sensors: 83 public repos, 74 DEV posts, 1852 DEV reactions, 2086 contributions this year">
 
-<img src="assets/starchart.svg" width="100%" alt="Star chart: one star per day of GitHub contributions over the last year, 2059 in total">
+<img src="assets/starchart.svg" width="100%" alt="Star chart: one star per day of GitHub contributions over the last year, 2086 in total">
 
 <img src="assets/h-orders.svg" width="100%" alt="10 Standing Orders (How I Work)">
 
