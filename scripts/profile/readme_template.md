@@ -45,8 +45,7 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 
 | Vessel | Mission | Status |
 |---|---|---|
-| [Not Quite](https://github.com/earlgreyhot1701D/not-quite) 🎁 | Got a gift that's not quite right? Tracks return deadlines so you don't miss the window. Photo reading is simulated in v1, and says so. Merry Shipmas 2026 | 🟢 [Live](https://not-quite.vercel.app) |
-| [Avanti Clew](https://github.com/earlgreyhot1701D/avanti-clew) | Always-on-top desktop tracker that reads one project status file. Counted percent, never guessed. Read only, no network | 🟡 |
+| [Avanti Clew](https://github.com/earlgreyhot1701D/avanti-clew) | Always-on-top desktop tracker that reads one project status file. Counted percent, never guessed. Read only, no network | 🟢 [Article](https://dev.to/necoz/are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj) |
 | [Lumen Clew](https://github.com/earlgreyhot1701D/lumen-clew) | Code health scanner. Awareness, not shame | 🟢 [Live](https://lumenclew.lovable.app) |
 | [Ariadne Clew](https://github.com/earlgreyhot1701D/Ariadne-Clew) | Turns messy LLM chat sessions into preserved reasoning | 🔵 |
 | [Heimdall](https://github.com/earlgreyhot1701D/heimdall) | Tests whether an AI gateway's access controls actually hold. Evidence for a [sponsored dev.to piece](https://dev.to/earlgreyhot1701d/gating-access-with-bifrost-nine-calls-three-refusals-one-trap-46h4) | 🔵 |
@@ -103,16 +102,17 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 
 {{transmissions}}
 
-💎 **8 Community Gems.** Gems are DEV's human-curated picks. Trusted curators hand out a limited number each day to spotlight work they think deserves a wider audience. No algorithm, just people with taste.
+💎 **13 Community Gems.** Gems are DEV's human-curated picks. Trusted curators hand out a limited number each day to spotlight work they think deserves a wider audience. No algorithm, just people with taste.
 
 | 💎 Picked as a gem | Date |
 |---|---|
+| [The Keynote Had Me at Hello](https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk) | Dec 2026 |
 | [Dead Keys: I Brought Back the Typing Games. Kiro Did the Heavy Lifting.](https://dev.to/earlgreyhot1701d/dead-keys-i-brought-back-the-typing-games-kiro-did-the-heavy-lifting-5gc2) | Nov 2026 |
 | [Ghost Rovers: I Called 12 Machines NASA Left Behind. One Picked Up.](https://dev.to/earlgreyhot1701d/ghost-rovers-i-called-12-machines-nasa-left-behind-one-picked-up-2575) | Nov 2026 |
 | [AI Took Me to Three Stages. I Still Don't Like Public Speaking.](https://dev.to/earlgreyhot1701d/ai-took-me-to-three-stages-i-still-dont-like-public-speaking-1g38) | Oct 2026 |
 | [My Agents Never Get Tired. I Do: On Satisficing](https://dev.to/earlgreyhot1701d/my-agents-never-get-tired-i-do-on-satisficing-1mb) | Sep 2026 |
 | [Block Zero: Oh, no! Claude, Kiro and I over-engineered the throwaway.](https://dev.to/earlgreyhot1701d/block-zero-oh-no-claude-kiro-and-i-over-engineered-the-throwaway-5d42) | Sep 2026 |
-| 💬 Plus 3 gems for comments, because the conversation counts too | |
+| 💬 Plus 7 gems for comments, because the conversation counts too | |
 
 <p align="center">
 <a href="https://dev.to/earlgreyhot1701d"><img src="https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/badge/badge_image/452/wecoded2026-winner-badge.png" width="72" alt="2026 WeCoded Winner" title="2026 WeCoded Winner"></a>

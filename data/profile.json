@@ -36,6 +36,15 @@
   },
   "fleet": [
     {
+      "slug": "not-quite",
+      "name": "Not Quite",
+      "role": "Return Deadlines",
+      "status": "live",
+      "url": "https://not-quite.vercel.app",
+      "line": "Got a gift that's not quite right? Paste the receipt, get the return deadline, urgency colors, and a calendar reminder. Saved on your phone only.",
+      "note": "Merry Shipmas 2026"
+    },
+    {
       "slug": "dead-keys",
       "name": "Dead Keys",
       "role": "Typing Trainer",
@@ -217,6 +226,7 @@
     }
   ],
   "gem_slugs": [
+    "the-keynote-had-me-at-hello-enk",
     "ai-took-me-to-three-stages-i-still-dont-like-public-speaking-1g38",
     "my-agents-never-get-tired-i-do-on-satisficing-1mb",
     "block-zero-oh-no-claude-kiro-and-i-over-engineered-the-throwaway-5d42",
@@ -318,7 +328,7 @@
     {
       "name": "Avanti Clew",
       "date": "2026-12-12",
-      "status": "building",
+      "status": "shipped",
       "repo": "avanti-clew"
     }
   ]
