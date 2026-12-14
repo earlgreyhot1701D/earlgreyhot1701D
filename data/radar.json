@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "window_days": 10,
  "repos": [
   {
    "repo": "not-quite",
    "created": "2026-12-12",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-14",
    "description": "Track return deadlines for gifts that are not quite right. Merry Shipmas 2026.",
    "homepage": "https://not-quite.vercel.app",
    "topics": [],
@@ -40,13 +40,6 @@
    "date": "2026-12-06",
    "reactions": 107,
    "comments": 84
-  },
-  {
-   "title": "Blunt Instrument, On Purpose: CodeNewbie's Podcast Has Me Thinking!",
-   "url": "https://dev.to/earlgreyhot1701d/blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d",
-   "date": "2026-12-03",
-   "reactions": 31,
-   "comments": 9
   }
  ]
 }
