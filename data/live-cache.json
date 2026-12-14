@@ -1,7 +1,23 @@
 {
- "dev_posts": 72,
- "dev_reactions": 1766,
+ "dev_posts": 74,
+ "dev_reactions": 1852,
  "latest": [
+  {
+   "title": "The Keynote Had Me at Hello",
+   "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
+   "slug": "the-keynote-had-me-at-hello-enk",
+   "date": "Dec 13",
+   "reactions": 38,
+   "comments": 21
+  },
+  {
+   "title": "Are We There Yet? A Pizza Tracker for My Builds.",
+   "url": "https://dev.to/necoz/are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj",
+   "slug": "are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj",
+   "date": "Dec 13",
+   "reactions": 48,
+   "comments": 7
+  },
   {
    "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
    "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
@@ -9,27 +25,11 @@
    "date": "Dec 6",
    "reactions": 107,
    "comments": 84
-  },
-  {
-   "title": "Blunt Instrument, On Purpose: CodeNewbie's Podcast Has Me Thinking!",
-   "url": "https://dev.to/earlgreyhot1701d/blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d",
-   "slug": "blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d",
-   "date": "Dec 3",
-   "reactions": 31,
-   "comments": 9
-  },
-  {
-   "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
-   "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
-   "slug": "formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
-   "date": "Nov 28",
-   "reactions": 78,
-   "comments": 40
   }
  ],
  "public_repos": 83,
  "followers": 15,
- "contrib_total": 2063,
+ "contrib_total": 2073,
  "contrib_weeks": [
   [
    0,
@@ -500,7 +500,7 @@
    3
   ],
   [
-   2,
+   3,
    0
   ]
  ],

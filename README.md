@@ -109,11 +109,11 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 
 <img src="assets/h-transmissions.svg" width="100%" alt="08 Transmissions from DEV (Writing)">
 
-<a href="https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj"><img src="assets/post-1.svg" width="100%" alt="DEV post: Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts."></a>
+<a href="https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk"><img src="assets/post-1.svg" width="100%" alt="DEV post: The Keynote Had Me at Hello"></a>
 
-<a href="https://dev.to/earlgreyhot1701d/blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d"><img src="assets/post-2.svg" width="100%" alt="DEV post: Blunt Instrument, On Purpose: CodeNewbie&#x27;s Podcast Has Me Thinking!"></a>
+<a href="https://dev.to/necoz/are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj"><img src="assets/post-2.svg" width="100%" alt="DEV post: Are We There Yet? A Pizza Tracker for My Builds."></a>
 
-<a href="https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5"><img src="assets/post-3.svg" width="100%" alt="DEV post: Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It&#x27;s 255."></a>
+<a href="https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj"><img src="assets/post-3.svg" width="100%" alt="DEV post: Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts."></a>
 
 💎 **13 Community Gems.** Gems are DEV's human-curated picks. Trusted curators hand out a limited number each day to spotlight work they think deserves a wider audience. No algorithm, just people with taste.
 
@@ -142,9 +142,9 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 
 <img src="assets/h-sensors.svg" width="100%" alt="09 Ship's Sensors (GitHub Stats)">
 
-<img src="assets/stats.svg" width="100%" alt="Ship&#x27;s sensors: 83 public repos, 72 DEV posts, 1766 DEV reactions, 2063 contributions this year">
+<img src="assets/stats.svg" width="100%" alt="Ship&#x27;s sensors: 83 public repos, 74 DEV posts, 1852 DEV reactions, 2073 contributions this year">
 
-<img src="assets/starchart.svg" width="100%" alt="Star chart: one star per day of GitHub contributions over the last year, 2063 in total">
+<img src="assets/starchart.svg" width="100%" alt="Star chart: one star per day of GitHub contributions over the last year, 2073 in total">
 
 <img src="assets/h-orders.svg" width="100%" alt="10 Standing Orders (How I Work)">
 
