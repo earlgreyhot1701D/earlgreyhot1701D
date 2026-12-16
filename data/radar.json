@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "window_days": 10,
  "repos": [
   {
    "repo": "not-quite",
    "created": "2026-12-12",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "description": "Track return deadlines for gifts that are not quite right. Merry Shipmas 2026.",
    "homepage": "https://not-quite.vercel.app",
    "topics": [],
    "stars": 0,
-   "readme_head": "# Not Quite.\n\nGot a gift that's not quite right? Not Quite tracks your return deadlines so you don't miss the window.\n\nBuilt for **Merry Shipmas 2026** (NERDCONF), Open build + Nebius.\n\n## v1 (Dec 11, 2026)\n- Add a receipt by pasting its text or typing the details\n- Deadline math, urgency colors (days left), Returned / Keeping it / Done\n- Calendar export (.ics) with a reminder before the deadline\n- Saved on your phone only (browser storage). No login, no account\n\n## Honest limits\n- Photo reading and store policy lookup are **simulated** in v1 and labeled as such in the app\n- v2: real receipt reading on Nebius Token Factory (open model, vision)\n- v3: live policy lookup with a cited source\n\nAI assisted. Human approved. Built by [@earlgreyhot1701D](https://github.com/earlgreyhot1701D).\n"
+   "readme_head": "# Not Quite.\n\nTrack return deadlines from receipt photos or pasted text, check store return policies, and export calendar reminders.\n\nLive app: https://not-quite.vercel.app/\n\nNo login. Your list stays on your phone. Built for **Merry Shipmas 2026** (NERDCONF), Open build + Nebius Power-Up.\n\n## How it works\n\n1. **Snap a receipt:** Photo is shrunk on your phone and read by Nebius Token Factory (`nvidia/Nemotron-3.5-Super-VL`, with `enable_thinking: false`).\n2. **Or paste text:** Read by code first (`lib/parse-text.js`). Nebius fills only the gaps, and code values win on conflicts for store, purchase date, and total.\n3. **Policy lookup:** OpenAI (`gpt-6-luna` via the Responses API with `web_search`, max 2 tool calls) finds the store's return policy and returns a cited link. The server fetches the cited page to check that the quote appears on it, and code labels the source as store or third party.\n4. **Holiday windows:** When both a regular return window and a holiday window apply, the later date is used only if it is verified on the store's page; otherwise the earlier date is used and the later one is shown as possible (`DEC-003`).\n5. **Check, save, and add to calendar:** You review or edit every field, save the card to your phone, and export an `.ics` reminder (9:00 AM local time) from the Saved screen or any active card.\n\n## What's real and what isn't\n\n- Every real Nebius call displays a live badge with the model name, response time (`ms`), and speed (`tok/s`) from that call. Nothing is hardcoded.\n- \"Couldn't verify\" is common on policy lookups because many retail sites block automated page checks (403, 429, timeouts, or JS-only pages).\n- You always confirm or edit the fields and deadline before saving.\n\n## Privacy\n\n- Your receipt photo or pasted text is sent once to Nebius to read it. Not Quite does not store or log it. The policy lookup sends only the store name and purchase date to OpenAI.\n- Your saved list lives only in browser storage (`localStorage`) on one device.\n- No accounts and no ad or analytics trackers. The only external script is the Merry Shipmas event's usage counter (`https://app.merryshipmas.com/u.js` with `data-project=\"not-quite\"`).\n\n## Security\n\n- API keys live only in server-side environment variables (`api/_ai-clients.js`).\n- Input size and schema validation run on both client and server (`contract/receipt.js`, `api/_validate.js`).\n- Rate limits (`api/_rate-limit.js`, backed by Upstash Redis): 10 calls per visitor per hour (salted SHA-256 hash of IP, raw IPs never stored) and 150 calls per day overall per endpoint, failing closed to a `429` resting state with manual entry still available.\n- SSRF guard on the quote check (`api/_verify-quote.js`): `https:` only, DNS lookup blocks loopback, private, link-local, and metadata addresses, max 2 redirects (each re-checked), 3-second timeout, 2 MB cap, no cookies, and `robots.txt` respected.\n- All DOM rendering uses `textContent` only (no `innerHTML`, no `eval`).\n- `/api/` is disallowed in `robots.txt` (`Content-Signal: search=yes, ai-input=no, ai-train=no`).\n\n## Tests\n\n`npm test` runs **73 checks** with zero real AI calls (mocked APIs):\n- 5 unit scripts: receipt contract (`10`), paste parser and merge (`14`), policy source/SSRF/quote guards (`14`), deadline math (`9`), and store-name cleaning + CSV export (`7`).\n- Headless Playwright UI smoke test (`scripts/smoke-ui.mjs`, `19` checks at `390px`) including `axe-core` on Home, Add, Paste, Check, and Saved, manifest check, and CSV export.\n- Accessibility: passes automated WCAG 2.2 AA checks (`axe-core`).\n- Deliberate breakage (missing card calendar button, blank empty-paste error, and `aria-label` mismatch before fixing WCAG 2.5.3) was shown to fail the suite.\n- GitHub Actions (`.github/workflows/test.yml`) runs `npm test` on every pull request and push to `main`.\n\n## Version history\n\n- **v1 (Dec 11):** Manual entry, deadline math, urgency colors, `.ics` calendar export, and phone-only storage.\n- **v2 (Dec 13, PRs #3, #4, #10):** About link, Home gap fix, first-visit steps, code-first paste parser, and 9:00 AM calendar alerts.\n- **v3 (Dec 13, PRs #11-#14):** Live photo receipt reading on Nebius Token Factory with Upstash Redis rate limits.\n- **v4 (Dec 13, PRs #15-#16):** Code-first paste with Nebius gap-fill fallback and live Nebius telemetry badge.\n- **v5 (Dec 14, PRs #17-#19):** Live OpenAI policy lookup, code-assigned source label, server-side quote check, and holiday return windows (`DEC-003`).\n- **v6 (Dec 14, PR #21):** \"Exit example\" banner on Home and tappable \"Not Quite.\" title to return home.\n- **v7 (Dec 15, PR #22):** \"Add to calendar\" on every active card, visible \"⌂ Home\" cue, policy lookup working state, `robots.txt`, and search metadata.\n- **v8 (Dec 15):** Home Screen app (`manifest.webmanifest`), cleaner ALL-CAPS store names on receipt reads, Export my list (CSV) with formula-injection protection, and Buy me a coffee link.\n\n## Run it yourself\n\n```bash\ngit clone https://github.com/earlgreyhot1701D/not-quite.git\ncd not-quite\nnpm ci\nnpx playwright install chromium\nnpm test\n```\n\nDeploys on Vercel. Required environment variable names (see `.env.example`):\n- `NEBIUS_API_KEY`\n- `NEBIUS_BASE_URL`\n- `NEBIUS_MODEL_ID`\n- `ALLOWED_ORIGIN`\n- `RATE_SALT`\n- `UPSTASH_REDIS_REST_URL`\n- `UPSTASH_REDIS_REST_TOKEN`\n- `OPENAI_API_KEY`\n- `OPENAI_MODEL_ID`\n\nWith Vercel's Upstash integration, the Redis variables may be named `KV_REST_API_URL` and `KV_REST_API_TOKEN`; the code accepts either.\n\n## Known limitations\n\n- Photo reading is not yet tested on every phone\n- Export to CSV; no import yet\n- The list stays on one device (browser storage only)\n- Store names keep the receipt's capitalization (for example, \"ZAPPOS\")\n- Calendar reminders fire at 9:00 AM local time\n\n## Docs\n\n- [Architecture](docs/ARCHITECTURE.md)\n- [Decisions log](docs/DECISIONS.md)\n- [Feedback log](docs/FEEDBACK.md)\n- [Launch plan](docs/LAUNCH.md)\n- [Build prompts](prompts/README.md)\n\n[About](https://clewlabs.org) ·"
   },
   {
    "repo": "Clew-Labs",
    "created": "2026-05-02",
-   "pushed": "2026-12-14",
+   "pushed": "2026-12-15",
    "description": "Clew Labs is the editorial home for L. Cordero and the Clew Suite of AI-assisted developer tools. Tools that help systems explain themselves. From courtroom to codebase. Built static, deployed on Replit.",
    "homepage": "https://clewlabs.org/",
    "topics": [],
@@ -38,15 +38,15 @@
    "title": "The Keynote Had Me at Hello",
    "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
    "date": "2026-12-13",
-   "reactions": 63,
-   "comments": 36
+   "reactions": 68,
+   "comments": 47
   },
   {
    "title": "Are We There Yet? A Pizza Tracker for My Builds.",
    "url": "https://dev.to/necoz/are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj",
    "date": "2026-12-13",
    "reactions": 54,
-   "comments": 9
+   "comments": 11
   },
   {
    "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
