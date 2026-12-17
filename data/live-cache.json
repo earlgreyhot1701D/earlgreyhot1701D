@@ -1,22 +1,22 @@
 {
  "dev_posts": 74,
- "dev_reactions": 1890,
+ "dev_reactions": 1901,
  "latest": [
   {
    "title": "The Keynote Had Me at Hello",
    "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
    "slug": "the-keynote-had-me-at-hello-enk",
    "date": "Dec 13",
-   "reactions": 69,
-   "comments": 50
+   "reactions": 79,
+   "comments": 60
   },
   {
    "title": "Are We There Yet? A Pizza Tracker for My Builds.",
    "url": "https://dev.to/necoz/are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj",
    "slug": "are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj",
    "date": "Dec 13",
-   "reactions": 54,
-   "comments": 11
+   "reactions": 55,
+   "comments": 15
   },
   {
    "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
@@ -503,10 +503,11 @@
    3,
    1,
    1,
+   0,
    0
   ]
  ],
- "fetched_at": "2026-12-16",
+ "fetched_at": "2026-12-17",
  "contrib_peak": {
   "date": "2026-05-02",
   "count": 212
