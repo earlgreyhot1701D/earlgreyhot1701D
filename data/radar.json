@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "window_days": 10,
  "repos": [
   {
    "repo": "Clew-Labs",
    "created": "2026-05-02",
-   "pushed": "2026-12-17",
+   "pushed": "2026-12-18",
    "description": "Clew Labs is the editorial home for L. Cordero and the Clew Suite of AI-assisted developer tools. Tools that help systems explain themselves. From courtroom to codebase. Built static, deployed on Replit.",
    "homepage": "https://clewlabs.org/",
    "topics": [],

@@ -24,7 +24,7 @@
    "slug": "should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
    "date": "Dec 6",
    "reactions": 107,
-   "comments": 84
+   "comments": 85
   }
  ],
  "public_repos": 83,
@@ -505,10 +505,11 @@
    1,
    0,
    1,
+   0,
    0
   ]
  ],
- "fetched_at": "2026-12-18",
+ "fetched_at": "2026-12-19",
  "contrib_peak": {
   "date": "2026-05-02",
   "count": 212
