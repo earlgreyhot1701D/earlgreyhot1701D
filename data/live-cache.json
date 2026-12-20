@@ -1,45 +1,36 @@
 {
- "dev_posts": 74,
- "dev_reactions": 1903,
+ "dev_posts": 75,
+ "dev_reactions": 1947,
  "latest": [
+  {
+   "title": "To Ship or Not to Ship... Not Quite",
+   "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
+   "slug": "to-ship-or-not-to-ship-not-quite-g34",
+   "date": "Dec 20",
+   "reactions": 39,
+   "comments": 11
+  },
   {
    "title": "The Keynote Had Me at Hello",
    "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
    "slug": "the-keynote-had-me-at-hello-enk",
    "date": "Dec 13",
-   "reactions": 81,
-   "comments": 65
+   "reactions": 82,
+   "comments": 67
   },
   {
    "title": "Are We There Yet? A Pizza Tracker for My Builds.",
    "url": "https://dev.to/necoz/are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj",
    "slug": "are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj",
    "date": "Dec 13",
-   "reactions": 55,
+   "reactions": 57,
    "comments": 15
-  },
-  {
-   "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
-   "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
-   "slug": "should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
-   "date": "Dec 6",
-   "reactions": 107,
-   "comments": 85
   }
  ],
- "public_repos": 83,
+ "public_repos": 84,
  "followers": 15,
- "contrib_total": 2096,
+ "contrib_total": 2104,
  "contrib_weeks": [
-  [
-   0,
-   1,
-   2,
-   0,
-   1,
-   0,
-   0
-  ],
   [
    0,
    0,
@@ -506,17 +497,19 @@
    0,
    1,
    0,
-   0
+   1
+  ],
+  [
+   1
   ]
  ],
- "fetched_at": "2026-12-19",
+ "fetched_at": "2026-12-20",
  "contrib_peak": {
   "date": "2026-05-02",
   "count": 212
  },
  "contrib_longest_streak": 9,
  "contrib_week_starts": [
-  "2025-12-14",
   "2025-12-21",
   "2025-12-28",
   "2026-01-04",
@@ -568,7 +561,8 @@
   "2026-11-22",
   "2026-11-29",
   "2026-12-06",
-  "2026-12-13"
+  "2026-12-13",
+  "2026-12-20"
  ],
  "topic_worlds": []
 }
