@@ -46,6 +46,7 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 | Vessel | Mission | Status |
 |---|---|---|
 | [Avanti Clew](https://github.com/earlgreyhot1701D/avanti-clew) | Always-on-top desktop tracker that reads one project status file. Counted percent, never guessed. Read only, no network | 🟢 [Article](https://dev.to/necoz/are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj) |
+| [A Gitmas Carol](https://github.com/earlgreyhot1701D/a-gitmas-carol) 🎄 | Three ghosts audit your year on GitHub: repos gone quiet, what's still moving, and the TODOs lurking in your code. Public launch pending | 🟡 |
 | [Lumen Clew](https://github.com/earlgreyhot1701D/lumen-clew) | Code health scanner. Awareness, not shame | 🟢 [Live](https://lumenclew.lovable.app) |
 | [Ariadne Clew](https://github.com/earlgreyhot1701D/Ariadne-Clew) | Turns messy LLM chat sessions into preserved reasoning | 🔵 |
 | [Heimdall](https://github.com/earlgreyhot1701D/heimdall) | Tests whether an AI gateway's access controls actually hold. Evidence for a [sponsored dev.to piece](https://dev.to/earlgreyhot1701d/gating-access-with-bifrost-nine-calls-three-refusals-one-trap-46h4) | 🔵 |

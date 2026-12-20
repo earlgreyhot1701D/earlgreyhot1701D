@@ -330,6 +330,12 @@
       "date": "2026-12-12",
       "status": "shipped",
       "repo": "avanti-clew"
+    },
+    {
+      "name": "A Gitmas Carol",
+      "date": "2026-12-20",
+      "status": "building",
+      "repo": "a-gitmas-carol"
     }
   ]
 }
