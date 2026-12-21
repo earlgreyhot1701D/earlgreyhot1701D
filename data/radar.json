@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "window_days": 10,
  "repos": [
   {
+   "repo": "a-gitmas-carol",
+   "created": "2026-12-20",
+   "pushed": "2026-12-21",
+   "description": "Three ghosts audit your 2026 on GitHub. Past opens the repos that went quiet. Present checks what's still moving. Yet to Come finds the TODOs and STUBs lurking in your code. Enter a public GitHub username for a Victorian Christmas story, a gentle roast, and a shareable illustrated 1600 x 900 PNG image. No login required. God bless us, every commit.",
+   "homepage": "https://a-gitmas-carol.vercel.app",
+   "topics": [],
+   "stars": 0,
+   "readme_head": "# A Gitmas Carol\n\n> The silver spoon was missing. Past proposed a binary search.\n\nThree ghosts arrive on Christmas morning to audit your year on GitHub. One brings a ledger. One brings the tea. The third has been reading your `TODO` comments.\n\n![A Gitmas Carol, with three Victorian spirits and a glowing branch lantern](public/social/GitmasSocial.png)\n\n**A Christmas gift for developers from [L. Cordero at Clew Labs](https://clewlabs.org/).** Inspired by Charles Dickens and built with GitHub Copilot Fusion.\n\n## Open the sample\n\nUse Node.js 24 from the project root. No dependency installation, GitHub account or API key is needed for the sample.\n\n```sh\nnode scripts/local-server.mjs\n```\n\nOpen [the homepage](http://127.0.0.1:4173/), choose **View sample report**, then **Share sample** to preview and download a 1600 × 900 PNG. The sample uses fictional data dated December 15, 2026. Stop the server with Ctrl+C.\n\nThe local preview deliberately disables live lookups. A hosted installation with live lookups enabled accepts a public GitHub username. No visitor sign in is required. Public launch is pending.\n\n## Meet the ghosts\n\n| Spirit | What appears in the ledger |\n| --- | --- |\n| Ghost of Commits Past | Eligible repositories last pushed at least 61 complete days ago |\n| Ghost of Commits Present | Eligible repositories pushed within 0 to 30 complete days |\n| Ghost of Commits Yet to Come | Distinct files with possible TODO or STUB comments |\n\n**Between Ghosts** counts repositories last pushed 31 to 60 days ago. A file can appear under Yet to Come even if its repository also appears under another ghost.\n\nThe ledger uses public repositories owned by an individual account. It excludes forks and archived projects. Activity reflects the latest push timestamp in the 2026 edition, regardless of who pushed. Later changes can obscure earlier activity. This snapshot cannot measure effort, accomplishment or technical debt.\n\nThe lookup examines up to five pages of 100 repositories and up to 100 search results per marker. GitHub indexing and these limits can leave gaps. Partial totals are lower bounds. Unavailable counts stay unknown.\n\n## Christmas Morning\n\nThe spirits assemble a short story from reviewed passages and verified counts. The same story supplies the quotation on your card. Saving the image happens in the browser. Nothing is posted automatically.\n\nThe optional Cloudflare Workers AI selector is disabled. If cleared for release, it can choose passage IDs from a fixed list using aggregate counts, year and coverage. It cannot write the text you see. Invalid replies and timeouts return the local story.\n\n## Build and review\n\n```sh\nnpm install\nnpm run lint\nnpm run format:check\nnode --test\n```\n\nThe installation is only for development tooling; the local sample runs with Node.js built-ins and does not require `node_modules/`.\n\nThe offline suite covers repository classification, search, storytelling, report rendering, export, API behavior and the generated homepage. The sharing build rewrites files in `public/`. Run it in a disposable build directory following [deployment guidance](DEPLOYMENT.md).\n\n| Location | Purpose |\n| --- | --- |\n| [src](src/) | GitHub retrieval, eligibility, report model and story selection |\n| [api](api/) | Server endpoint for username submissions |\n| [public](public/) | Homepage, sample, report, fonts and PNG export |\n| [scripts](scripts/) | Local preview and sharing metadata |\n| [test](test/) | Offline examples and regression checks |\n\nRead the [product requirements](PRD.md), [architecture](ARCHITECTURE.md), [acceptance criteria](ACCEPTANCE.md) and [project status](STATUS.md). See [contributing](CONTRIBUTING.md) and [security](SECURITY.md) before opening an issue or pull request.\n\n## License and credits\n\nThe original source code is available under the [MIT License](LICENSE). The illustrations, icons, editorial copy, promotional graphics and branding are outside that grant. The bundled fonts retain their individual licenses. See [notices](NOTICE.md) for details.\n\n*God bless us, every commit.*\n"
+  },
+  {
    "repo": "calliope-clew",
    "created": "2026-12-20",
-   "pushed": "2026-12-20",
+   "pushed": "2026-12-21",
    "description": "Calliope Clew remembers every talk you give, so the next one lands. Drop in a past deck or draft, log where you gave it and how the room took it, then get an outline for a new invite built only from your own rated stories. Gaps stay honest. AWS Amplify + Amazon Nova. Built with Kiro for the AWS Amplify Your Ideas hackathon.",
    "homepage": "",
    "topics": [],
    "stars": 0,
    "readme_head": "# Calliope Clew\n\nRemembers every talk you give, so the next one lands.\n\nBuilt for the AWS Builder Center \"Amplify Your Ideas\" hackathon. Work in progress.\n\n- Live app: (coming)\n- Demo video: (coming)\n- Article: (coming)\n\n## Status\nPlanning. See `docs/prd.md` and `STATUS.md`.\n\n## Prior work\nThe idea comes from a private note written in September 2026. Nothing from it was ever built or published.\n\n## License\nMIT. Fonts in `design/studio-mockup/Type/` are under the SIL Open Font License (see each OFL file).\n\nAI assisted. Human approved. Powered by NLP.\n"
-  },
-  {
-   "repo": "a-gitmas-carol",
-   "created": "2026-12-20",
-   "pushed": "2026-12-20",
-   "description": "Three ghosts audit your 2026 on GitHub. Past opens the repos that went quiet. Present checks what's still moving. Yet to Come finds the TODOs and STUBs lurking in your code. Enter a public GitHub username for a Victorian Christmas story, a gentle roast, and a shareable illustrated 1600 x 900 PNG image. No login required. God bless us, every commit.",
-   "homepage": "",
-   "topics": [],
-   "stars": 0,
-   "readme_head": "# A Gitmas Carol\n\n> The silver spoon was missing. Past proposed a binary search.\n\nThree ghosts arrive on Christmas morning to audit your year on GitHub. One brings a ledger. One brings the tea. The third has been reading your `TODO` comments.\n\n![A Gitmas Carol, with three Victorian spirits and a glowing branch lantern](public/social/GitmasSocial.png)\n\n**A Christmas gift for developers from [L. Cordero at Clew Labs](https://clewlabs.org/).** Inspired by Charles Dickens and built with GitHub Copilot Fusion.\n\n## Open the sample\n\nUse Node.js 24 from the project root. No dependency installation, GitHub account or API key is needed for the sample.\n\n```sh\nnode scripts/local-server.mjs\n```\n\nOpen [the homepage](http://127.0.0.1:4173/), choose **View sample report**, then **Share sample** to preview and download a 1600 × 900 PNG. The sample uses fictional data dated December 15, 2026. Stop the server with Ctrl+C.\n\nThe local preview deliberately disables live lookups. A hosted installation with live lookups enabled accepts a public GitHub username. No visitor sign in is required. Public launch is pending.\n\n## Meet the ghosts\n\n| Spirit | What appears in the ledger |\n| --- | --- |\n| Ghost of Commits Past | Eligible repositories last pushed at least 61 complete days ago |\n| Ghost of Commits Present | Eligible repositories pushed within 0 to 30 complete days |\n| Ghost of Commits Yet to Come | Distinct files with possible TODO or STUB comments |\n\n**Between Ghosts** counts repositories last pushed 31 to 60 days ago. A file can appear under Yet to Come even if its repository also appears under another ghost.\n\nThe ledger uses public repositories owned by an individual account. It excludes forks and archived projects. Activity reflects the latest push timestamp in the 2026 edition, regardless of who pushed. Later changes can obscure earlier activity. This snapshot cannot measure effort, accomplishment or technical debt.\n\nThe lookup examines up to five pages of 100 repositories and up to 100 search results per marker. GitHub indexing and these limits can leave gaps. Partial totals are lower bounds. Unavailable counts stay unknown.\n\n## Christmas Morning\n\nThe spirits assemble a short story from reviewed passages and verified counts. The same story supplies the quotation on your card. Saving the image happens in the browser. Nothing is posted automatically.\n\nThe optional Cloudflare Workers AI selector is disabled. If cleared for release, it can choose passage IDs from a fixed list using aggregate counts, year and coverage. It cannot write the text you see. Invalid replies and timeouts return the local story.\n\n## Build and review\n\n```sh\nnpm install\nnpm run lint\nnpm run format:check\nnode --test\n```\n\nThe installation is only for development tooling; the local sample runs with Node.js built-ins and does not require `node_modules/`.\n\nThe offline suite covers repository classification, search, storytelling, report rendering, export, API behavior and the generated homepage. The sharing build rewrites files in `public/`. Run it in a disposable build directory following [deployment guidance](DEPLOYMENT.md).\n\n| Location | Purpose |\n| --- | --- |\n| [src](src/) | GitHub retrieval, eligibility, report model and story selection |\n| [api](api/) | Server endpoint for username submissions |\n| [public](public/) | Homepage, sample, report, fonts and PNG export |\n| [scripts](scripts/) | Local preview and sharing metadata |\n| [test](test/) | Offline examples and regression checks |\n\nRead the [product requirements](PRD.md), [architecture](ARCHITECTURE.md), [acceptance criteria](ACCEPTANCE.md) and [project status](STATUS.md). See [contributing](CONTRIBUTING.md) and [security](SECURITY.md) before opening an issue or pull request.\n\n## License and credits\n\nThe original source code is available under the [MIT License](LICENSE). The illustrations, icons, editorial copy, promotional graphics and branding are outside that grant. The bundled fonts retain their individual licenses. See [notices](NOTICE.md) for details.\n\n*God bless us, every commit.*\n"
   },
   {
    "repo": "Clew-Labs",
@@ -58,15 +58,15 @@
    "title": "To Ship or Not to Ship... Not Quite",
    "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
    "date": "2026-12-20",
-   "reactions": 41,
-   "comments": 13
+   "reactions": 44,
+   "comments": 26
   },
   {
    "title": "The Keynote Had Me at Hello",
    "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
    "date": "2026-12-13",
    "reactions": 82,
-   "comments": 67
+   "comments": 68
   },
   {
    "title": "Are We There Yet? A Pizza Tracker for My Builds.",
