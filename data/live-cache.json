@@ -1,14 +1,14 @@
 {
  "dev_posts": 75,
- "dev_reactions": 1952,
+ "dev_reactions": 1958,
  "latest": [
   {
    "title": "To Ship or Not to Ship... Not Quite",
    "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
    "slug": "to-ship-or-not-to-ship-not-quite-g34",
    "date": "Dec 20",
-   "reactions": 44,
-   "comments": 26
+   "reactions": 50,
+   "comments": 41
   },
   {
    "title": "The Keynote Had Me at Hello",
@@ -29,7 +29,7 @@
  ],
  "public_repos": 85,
  "followers": 15,
- "contrib_total": 2094,
+ "contrib_total": 2115,
  "contrib_weeks": [
   [
    0,
@@ -501,10 +501,11 @@
   ],
   [
    2,
+   2,
    0
   ]
  ],
- "fetched_at": "2026-12-21",
+ "fetched_at": "2026-12-22",
  "contrib_peak": {
   "date": "2026-05-02",
   "count": 212
