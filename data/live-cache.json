@@ -1,14 +1,22 @@
 {
- "dev_posts": 75,
- "dev_reactions": 1958,
+ "dev_posts": 76,
+ "dev_reactions": 1962,
  "latest": [
+  {
+   "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
+   "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-jn9",
+   "slug": "a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-jn9",
+   "date": "Dec 23",
+   "reactions": 0,
+   "comments": 0
+  },
   {
    "title": "To Ship or Not to Ship... Not Quite",
    "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
    "slug": "to-ship-or-not-to-ship-not-quite-g34",
    "date": "Dec 20",
-   "reactions": 50,
-   "comments": 41
+   "reactions": 54,
+   "comments": 44
   },
   {
    "title": "The Keynote Had Me at Hello",
@@ -16,20 +24,12 @@
    "slug": "the-keynote-had-me-at-hello-enk",
    "date": "Dec 13",
    "reactions": 82,
-   "comments": 68
-  },
-  {
-   "title": "Are We There Yet? A Pizza Tracker for My Builds.",
-   "url": "https://dev.to/necoz/are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj",
-   "slug": "are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj",
-   "date": "Dec 13",
-   "reactions": 57,
-   "comments": 15
+   "comments": 69
   }
  ],
  "public_repos": 85,
  "followers": 15,
- "contrib_total": 2115,
+ "contrib_total": 2120,
  "contrib_weeks": [
   [
    0,
@@ -502,10 +502,11 @@
   [
    2,
    2,
+   1,
    0
   ]
  ],
- "fetched_at": "2026-12-22",
+ "fetched_at": "2026-12-23",
  "contrib_peak": {
   "date": "2026-05-02",
   "count": 212

@@ -110,11 +110,11 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 
 <img src="assets/h-transmissions.svg" width="100%" alt="08 Transmissions from DEV (Writing)">
 
-<a href="https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34"><img src="assets/post-1.svg" width="100%" alt="DEV post: To Ship or Not to Ship... Not Quite"></a>
+<a href="https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-jn9"><img src="assets/post-1.svg" width="100%" alt="DEV post: A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts"></a>
 
-<a href="https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk"><img src="assets/post-2.svg" width="100%" alt="DEV post: The Keynote Had Me at Hello"></a>
+<a href="https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34"><img src="assets/post-2.svg" width="100%" alt="DEV post: To Ship or Not to Ship... Not Quite"></a>
 
-<a href="https://dev.to/necoz/are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj"><img src="assets/post-3.svg" width="100%" alt="DEV post: Are We There Yet? A Pizza Tracker for My Builds."></a>
+<a href="https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk"><img src="assets/post-3.svg" width="100%" alt="DEV post: The Keynote Had Me at Hello"></a>
 
 💎 **13 Community Gems.** Gems are DEV's human-curated picks. Trusted curators hand out a limited number each day to spotlight work they think deserves a wider audience. No algorithm, just people with taste.
 
@@ -143,9 +143,9 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 
 <img src="assets/h-sensors.svg" width="100%" alt="09 Ship's Sensors (GitHub Stats)">
 
-<img src="assets/stats.svg" width="100%" alt="Ship&#x27;s sensors: 85 public repos, 75 DEV posts, 1958 DEV reactions, 2115 contributions this year">
+<img src="assets/stats.svg" width="100%" alt="Ship&#x27;s sensors: 85 public repos, 76 DEV posts, 1962 DEV reactions, 2120 contributions this year">
 
-<img src="assets/starchart.svg" width="100%" alt="Star chart: one star per day of GitHub contributions over the last year, 2115 in total">
+<img src="assets/starchart.svg" width="100%" alt="Star chart: one star per day of GitHub contributions over the last year, 2120 in total">
 
 <img src="assets/h-orders.svg" width="100%" alt="10 Standing Orders (How I Work)">
 
@@ -169,4 +169,4 @@ I don't write code from scratch. I give creative direction and validation: AI to
 
 <img src="assets/footer.svg" width="100%" alt="End transmission. AI assisted. Human approved. Powered by NLP.">
 
-<sub>This page redraws itself daily from the DEV and GitHub APIs. Last sensor sweep: 2026-12-22.</sub>
+<sub>This page redraws itself daily from the DEV and GitHub APIs. Last sensor sweep: 2026-12-23.</sub>
