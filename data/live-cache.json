@@ -1,22 +1,22 @@
 {
  "dev_posts": 76,
- "dev_reactions": 1962,
+ "dev_reactions": 2030,
  "latest": [
   {
    "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
-   "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-jn9",
-   "slug": "a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-jn9",
-   "date": "Dec 23",
-   "reactions": 0,
-   "comments": 0
+   "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
+   "slug": "a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
+   "date": "Dec 24",
+   "reactions": 57,
+   "comments": 15
   },
   {
    "title": "To Ship or Not to Ship... Not Quite",
    "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
    "slug": "to-ship-or-not-to-ship-not-quite-g34",
    "date": "Dec 20",
-   "reactions": 54,
-   "comments": 44
+   "reactions": 65,
+   "comments": 48
   },
   {
    "title": "The Keynote Had Me at Hello",
@@ -24,7 +24,7 @@
    "slug": "the-keynote-had-me-at-hello-enk",
    "date": "Dec 13",
    "reactions": 82,
-   "comments": 69
+   "comments": 70
   }
  ],
  "public_repos": 85,
@@ -503,10 +503,11 @@
    2,
    2,
    1,
+   0,
    0
   ]
  ],
- "fetched_at": "2026-12-23",
+ "fetched_at": "2026-12-24",
  "contrib_peak": {
   "date": "2026-05-02",
   "count": 212
