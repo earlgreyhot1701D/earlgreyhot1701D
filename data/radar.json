@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "window_days": 10,
  "repos": [
   {
    "repo": "Clew-Labs",
    "created": "2026-05-02",
-   "pushed": "2026-12-23",
+   "pushed": "2026-12-24",
    "description": "Clew Labs is the editorial home for L. Cordero and the Clew Suite of AI-assisted developer tools. Tools that help systems explain themselves. From courtroom to codebase. Built static, deployed on Replit.",
    "homepage": "https://clewlabs.org/",
    "topics": [],
@@ -48,14 +48,14 @@
    "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
    "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
    "date": "2026-12-24",
-   "reactions": 60,
-   "comments": 15
+   "reactions": 73,
+   "comments": 19
   },
   {
    "title": "To Ship or Not to Ship... Not Quite",
    "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
    "date": "2026-12-20",
-   "reactions": 65,
+   "reactions": 67,
    "comments": 48
   }
  ]
