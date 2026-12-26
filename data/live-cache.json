@@ -1,14 +1,14 @@
 {
  "dev_posts": 76,
- "dev_reactions": 2048,
+ "dev_reactions": 2049,
  "latest": [
   {
    "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
    "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
    "slug": "a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
    "date": "Dec 24",
-   "reactions": 73,
-   "comments": 19
+   "reactions": 74,
+   "comments": 21
   },
   {
    "title": "To Ship or Not to Ship... Not Quite",
@@ -505,10 +505,11 @@
    1,
    0,
    0,
+   0,
    0
   ]
  ],
- "fetched_at": "2026-12-25",
+ "fetched_at": "2026-12-26",
  "contrib_peak": {
   "date": "2026-05-02",
   "count": 212
