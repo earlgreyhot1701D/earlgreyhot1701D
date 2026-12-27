@@ -334,8 +334,14 @@
     {
       "name": "A Gitmas Carol",
       "date": "2026-12-20",
-      "status": "building",
+      "status": "shipped",
       "repo": "a-gitmas-carol"
+    },
+    {
+      "name": "Calliope Clew",
+      "date": "2026-12-20",
+      "status": "building",
+      "repo": "calliope-clew"
     }
   ]
 }
