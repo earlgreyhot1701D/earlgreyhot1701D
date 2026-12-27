@@ -54,7 +54,8 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 | Vessel | Mission | Status |
 |---|---|---|
 | [Avanti Clew](https://github.com/earlgreyhot1701D/avanti-clew) | Always-on-top desktop tracker that reads one project status file. Counted percent, never guessed. Read only, no network | 🟢 [Article](https://dev.to/necoz/are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj) |
-| [A Gitmas Carol](https://github.com/earlgreyhot1701D/a-gitmas-carol) 🎄 | Three ghosts audit your year on GitHub: repos gone quiet, what's still moving, and the TODOs lurking in your code. Public launch pending | 🟡 |
+| [A Gitmas Carol](https://github.com/earlgreyhot1701D/a-gitmas-carol) 🎄 | Three ghosts audit your year on GitHub: repos gone quiet, what's still moving, and the TODOs lurking in your code. No login, and you leave with a shareable card | 🟢 [Live](https://www.gitmas.lol/) · [Article](https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2) |
+| [Calliope Clew](https://github.com/earlgreyhot1701D/calliope-clew) | Remembers every talk you give, so the next one lands. New outlines built only from your own rated stories. AWS Amplify Your Ideas hackathon | 🟡 |
 | [Lumen Clew](https://github.com/earlgreyhot1701D/lumen-clew) | Code health scanner. Awareness, not shame | 🟢 [Live](https://lumenclew.lovable.app) |
 | [Ariadne Clew](https://github.com/earlgreyhot1701D/Ariadne-Clew) | Turns messy LLM chat sessions into preserved reasoning | 🔵 |
 | [Heimdall](https://github.com/earlgreyhot1701D/heimdall) | Tests whether an AI gateway's access controls actually hold. Evidence for a [sponsored dev.to piece](https://dev.to/earlgreyhot1701d/gating-access-with-bifrost-nine-calls-three-refusals-one-trap-46h4) | 🔵 |
@@ -143,9 +144,9 @@ Off duty: Supernote devotee, Lakers lifer, and certain that earl grey hot is the
 
 <img src="assets/h-sensors.svg" width="100%" alt="09 Ship's Sensors (GitHub Stats)">
 
-<img src="assets/stats.svg" width="100%" alt="Ship&#x27;s sensors: 85 public repos, 76 DEV posts, 2051 DEV reactions, 2121 contributions this year">
+<img src="assets/stats.svg" width="100%" alt="Ship&#x27;s sensors: 85 public repos, 76 DEV posts, 2052 DEV reactions, 2131 contributions this year">
 
-<img src="assets/starchart.svg" width="100%" alt="Star chart: one star per day of GitHub contributions over the last year, 2121 in total">
+<img src="assets/starchart.svg" width="100%" alt="Star chart: one star per day of GitHub contributions over the last year, 2131 in total">
 
 <img src="assets/h-orders.svg" width="100%" alt="10 Standing Orders (How I Work)">
 
