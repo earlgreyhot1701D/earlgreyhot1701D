@@ -1,14 +1,14 @@
 {
  "dev_posts": 76,
- "dev_reactions": 2049,
+ "dev_reactions": 2051,
  "latest": [
   {
    "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
    "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
    "slug": "a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
    "date": "Dec 24",
-   "reactions": 74,
-   "comments": 21
+   "reactions": 76,
+   "comments": 29
   },
   {
    "title": "To Ship or Not to Ship... Not Quite",
@@ -29,17 +29,8 @@
  ],
  "public_repos": 85,
  "followers": 15,
- "contrib_total": 2120,
+ "contrib_total": 2121,
  "contrib_weeks": [
-  [
-   0,
-   0,
-   0,
-   0,
-   1,
-   1,
-   1
-  ],
   [
    1,
    0,
@@ -507,16 +498,18 @@
    0,
    0,
    0
+  ],
+  [
+   1
   ]
  ],
- "fetched_at": "2026-12-26",
+ "fetched_at": "2026-12-27",
  "contrib_peak": {
   "date": "2026-05-02",
   "count": 212
  },
  "contrib_longest_streak": 9,
  "contrib_week_starts": [
-  "2025-12-21",
   "2025-12-28",
   "2026-01-04",
   "2026-01-11",
@@ -568,7 +561,8 @@
   "2026-11-29",
   "2026-12-06",
   "2026-12-13",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-27"
  ],
  "topic_worlds": []
 }
