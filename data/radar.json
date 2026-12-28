@@ -1,7 +1,17 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "window_days": 10,
  "repos": [
+  {
+   "repo": "calliope-clew",
+   "created": "2026-12-20",
+   "pushed": "2026-12-28",
+   "description": "Calliope Clew remembers every talk you give, so the next one lands. Drop in a past deck or draft, log where you gave it and how the room took it, then get an outline for a new invite built only from your own rated stories. Gaps stay honest. AWS Amplify + Amazon Nova. Built with Kiro for the AWS Amplify Your Ideas hackathon.",
+   "homepage": "",
+   "topics": [],
+   "stars": 0,
+   "readme_head": "# Calliope Clew\n\nRemembers every talk you give, so the next one lands.\n\nBuilt for the AWS Builder Center \"Amplify Your Ideas\" hackathon. Work in progress.\n\n- Live app: (coming)\n- Demo video: (coming)\n- Article: (coming)\n\n## Status\nPlanning, the technical spikes, and the data contract are done: sample data, an owner-only database schema, and CI. The screens are next. Live progress: CHECKLIST.md. Plan: docs/prd.md.\n\n## Prior work\nThe idea comes from a private note written in September 2026. Nothing from it was ever built or published.\n\n## License\nMIT. Fonts in `design/studio-mockup/Type/` are under the SIL Open Font License (see each OFL file).\n\nAI assisted. Human approved. Powered by NLP.\n"
+  },
   {
    "repo": "Clew-Labs",
    "created": "2026-05-02",
@@ -42,16 +52,6 @@
    "readme_head": "# A Gitmas Carol\n\n[**Summon the ghosts**](https://www.gitmas.lol/) | [Try the fictional sample](https://www.gitmas.lol/report.html?fixture=sample) | [Architecture](#architecture)\n\nEnter a public GitHub username to rediscover quiet projects, see recent work and find promises left in code. Take home a shareable 1600 x 900 illustrated card. No sign in required.\n\nThree ghosts arrive on Christmas morning to audit your year on GitHub. One brings a ledger. One brings the tea. The third has been reading your `TODO` comments.\n\n![A Gitmas Carol, with three Victorian spirits and a glowing branch lantern](public/social/GitmasSocial.png)\n\n**A Christmas gift for developers from [L. Cordero at Clew Labs](https://clewlabs.org/).** Inspired by Charles Dickens and built with GitHub Copilot Fusion.\n\n## Run the sample locally\n\nUse Node.js 24 from the project root. No dependency installation, GitHub account or API key is needed for the sample.\n\n```sh\nnode scripts/local-server.mjs\n```\n\nOpen [the homepage](http://127.0.0.1:4173/), choose **View sample report**, then **Share sample** to preview and download a 1600 x 900 PNG. The sample uses fictional data dated December 15, 2026. Stop the server with Ctrl+C.\n\nThe local preview deliberately disables live lookups. A hosted installation with live lookups enabled accepts a public GitHub username. No visitor sign in is required.\n\n## Privacy\n\nA Gitmas Carol uses your GitHub username to retrieve public information from GitHub. Our application does not intentionally write your username or report contents to application logs. Our hosting provider, Vercel, may record your GitHub username in infrastructure request metadata when communicating with GitHub.\n\nWe use limited homepage analytics to understand how visitors discover the site. Report and export pages are excluded from analytics. Selected referring websites may be recorded by origin without their full page paths. No AI service processes your report, and you decide whether to share your results.\n\n## Meet the ghosts\n\n| Spirit | What appears in the ledger |\n| --- | --- |\n| Ghost of Commits Past | Eligible repositories last pushed at least 61 complete days ago |\n| Ghost of Commits Present | Eligible repositories pushed within 0 to 30 complete days |\n| Ghost of Commits Yet to Come | Distinct files with possible TODO or STUB comments |\n\n**Between Ghosts** counts repositories last pushed 31 to 60 days ago. A file can appear under Yet to Come even if its repository also appears under another ghost.\n\nThe ledger uses public repositories owned by an individual account. It excludes forks and archived projects. Activity reflects the latest push timestamp in the 2026 edition, regardless of who pushed. Later changes can obscure earlier activity. This snapshot cannot measure effort, accomplishment or technical debt.\n\nThe lookup examines up to five pages of 100 repositories and up to 100 search results per marker. GitHub indexing and these limits can leave gaps. Partial totals are lower bounds. Unavailable counts stay unknown.\n\n## Christmas Morning\n\nThe spirits assemble a short story from reviewed passages and verified counts. The same story supplies the quotation on your card. Saving the image happens in the browser. Nothing is posted automatically.\n\nThe optional Cloudflare Workers AI selector is disabled. If cleared for release, it can choose passage IDs from a fixed list using aggregate counts, year and coverage. It cannot write the text you see. Invalid replies and timeouts return the local story.\n\n## Architecture\n\nThe sample and live lookup feed the same report renderer. The sample can run offline. Only the live path needs the server and a GitHub token.\n\n```mermaid\nflowchart TD\n    Visitor[\"Enter a public username\"] -->|POST /api/carol| API[\"Vercel function (api/carol.js)\"]\n    API -->|Validate account and fetch public repositories| GH[\"GitHub REST API\"]\n    GH -->|Profile and repository metadata| Filter[\"Check ownership and eligibility\"]\n    Filter --> Dates[\"Classify by last push\"]\n    Filter --> Allowed[\"Eligible repository list\"]\n    API -->|Search for TODO and STUB| GH\n    GH -->|Search matches| Files[\"Filter and count distinct files\"]\n    Allowed --> Files\n    Dates --> Model[\"Build report and select story passages\"]\n    Files --> Model\n    Model -->|JSON in browser memory| Report[\"Report renderer\"]\n    Sample[\"Fictional sample (public/sample.json)\"] --> Report\n    Report -->|Choose Share| Canvas[\"Browser canvas at 1600 x 900\"]\n    Canvas --> Save[\"Download PNG or open native sharing\"]\n```\n\n**Why the two filters?** A repository can belong to Past and still contain a promise for the future. The server classifies activity by repository and checks search matches against the eligible set separately. Two markers in the same file count once. A failed search leaves the count unknown.\n\n**Where the data goes.** The browser submits the username in a POST body. The server keeps the GitHub token and returns a report model. The homepage passes the model to the report frame in memory so the username stays out of the report URL. The browser draws the card locally.\n\n## How I built it\n\nI built A Gitmas Carol with GitHub Copilot Fusion in the GitHub Copilot app, from the repository rules and story engine through the report, PNG exporter and regression tests. I directed the illustrations with ChatGPT. Claude also helped with referral privacy and release review.\n\nOne test case captures the design problem. A project last pushed 45 days ago lands **Between Ghosts**. It still counts toward the total, and a matching file can still appear under Yet to Come. See [the classifier](src/classify.js), [the search filter](src/scanStubs.js) and [the report model](src/report.js).\n\n## Build and review\n\nThe production release passed 118 offline tests. To run the checks locally, use Node.js 24 and the commands below.\n\n```sh\nnpm install\nnpm run lint\nnpm run format:check\nnode --test\n```\n\nThe installation is only for development tooling. The local sample runs w"
   },
   {
-   "repo": "calliope-clew",
-   "created": "2026-12-20",
-   "pushed": "2026-12-21",
-   "description": "Calliope Clew remembers every talk you give, so the next one lands. Drop in a past deck or draft, log where you gave it and how the room took it, then get an outline for a new invite built only from your own rated stories. Gaps stay honest. AWS Amplify + Amazon Nova. Built with Kiro for the AWS Amplify Your Ideas hackathon.",
-   "homepage": "",
-   "topics": [],
-   "stars": 0,
-   "readme_head": "# Calliope Clew\n\nRemembers every talk you give, so the next one lands.\n\nBuilt for the AWS Builder Center \"Amplify Your Ideas\" hackathon. Work in progress.\n\n- Live app: (coming)\n- Demo video: (coming)\n- Article: (coming)\n\n## Status\nPlanning. See `docs/prd.md` and `STATUS.md`.\n\n## Prior work\nThe idea comes from a private note written in September 2026. Nothing from it was ever built or published.\n\n## License\nMIT. Fonts in `design/studio-mockup/Type/` are under the SIL Open Font License (see each OFL file).\n\nAI assisted. Human approved. Powered by NLP.\n"
-  },
-  {
    "repo": "not-quite",
    "created": "2026-12-12",
    "pushed": "2026-12-20",
@@ -67,14 +67,14 @@
    "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
    "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
    "date": "2026-12-24",
-   "reactions": 77,
-   "comments": 33
+   "reactions": 84,
+   "comments": 37
   },
   {
    "title": "To Ship or Not to Ship... Not Quite",
    "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
    "date": "2026-12-20",
-   "reactions": 67,
+   "reactions": 68,
    "comments": 48
   }
  ]
