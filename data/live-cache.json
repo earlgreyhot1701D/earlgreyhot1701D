@@ -1,14 +1,22 @@
 {
- "dev_posts": 76,
- "dev_reactions": 2061,
+ "dev_posts": 77,
+ "dev_reactions": 2129,
  "latest": [
+  {
+   "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
+   "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
+   "slug": "dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
+   "date": "Dec 29",
+   "reactions": 67,
+   "comments": 16
+  },
   {
    "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
    "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
    "slug": "a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
    "date": "Dec 24",
-   "reactions": 84,
-   "comments": 37
+   "reactions": 85,
+   "comments": 41
   },
   {
    "title": "To Ship or Not to Ship... Not Quite",
@@ -17,14 +25,6 @@
    "date": "Dec 20",
    "reactions": 68,
    "comments": 48
-  },
-  {
-   "title": "The Keynote Had Me at Hello",
-   "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
-   "slug": "the-keynote-had-me-at-hello-enk",
-   "date": "Dec 13",
-   "reactions": 82,
-   "comments": 70
   }
  ],
  "public_repos": 85,
@@ -501,10 +501,11 @@
   ],
   [
    1,
+   0,
    0
   ]
  ],
- "fetched_at": "2026-12-28",
+ "fetched_at": "2026-12-29",
  "contrib_peak": {
   "date": "2026-05-02",
   "count": 212
