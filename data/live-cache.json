@@ -1,22 +1,22 @@
 {
  "dev_posts": 77,
- "dev_reactions": 2129,
+ "dev_reactions": 2152,
  "latest": [
   {
    "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
    "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
    "slug": "dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
    "date": "Dec 29",
-   "reactions": 67,
-   "comments": 16
+   "reactions": 89,
+   "comments": 48
   },
   {
    "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
    "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
    "slug": "a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
    "date": "Dec 24",
-   "reactions": 85,
-   "comments": 41
+   "reactions": 86,
+   "comments": 42
   },
   {
    "title": "To Ship or Not to Ship... Not Quite",
@@ -502,10 +502,11 @@
   [
    1,
    0,
+   0,
    0
   ]
  ],
- "fetched_at": "2026-12-29",
+ "fetched_at": "2026-12-30",
  "contrib_peak": {
   "date": "2026-05-02",
   "count": 212
