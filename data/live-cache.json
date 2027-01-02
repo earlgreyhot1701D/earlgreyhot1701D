@@ -1,14 +1,14 @@
 {
  "dev_posts": 77,
- "dev_reactions": 2207,
+ "dev_reactions": 2229,
  "latest": [
   {
    "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
    "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
    "slug": "dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
    "date": "Dec 29 '26",
-   "reactions": 129,
-   "comments": 71
+   "reactions": 151,
+   "comments": 81
   },
   {
    "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
@@ -16,7 +16,7 @@
    "slug": "a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
    "date": "Dec 24 '26",
    "reactions": 86,
-   "comments": 44
+   "comments": 46
   },
   {
    "title": "To Ship or Not to Ship... Not Quite",
@@ -29,7 +29,7 @@
  ],
  "public_repos": 85,
  "followers": 16,
- "contrib_total": 2110,
+ "contrib_total": 2115,
  "contrib_weeks": [
   [
    1,
@@ -505,10 +505,11 @@
    0,
    0,
    1,
+   1,
    1
   ]
  ],
- "fetched_at": "2027-01-01",
+ "fetched_at": "2027-01-02",
  "contrib_peak": {
   "date": "2026-05-02",
   "count": 212

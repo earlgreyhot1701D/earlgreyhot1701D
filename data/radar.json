@@ -1,21 +1,21 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "window_days": 10,
  "repos": [
   {
    "repo": "calliope-clew",
    "created": "2026-12-20",
-   "pushed": "2027-01-01",
+   "pushed": "2027-01-02",
    "description": "Calliope Clew remembers every talk you give, so the next one lands. Drop in a past deck or draft, log where you gave it and how the room took it, then get an outline for a new invite built only from your own rated stories. Gaps stay honest. AWS Amplify + Amazon Nova. Built with Kiro for the AWS Amplify Your Ideas hackathon.",
    "homepage": "",
    "topics": [],
    "stars": 0,
-   "readme_head": "# Calliope Clew\n\nRemembers every talk you give, so the next one lands.\n\nBuilt for the AWS Builder Center \"Amplify Your Ideas\" hackathon. Work in progress.\n\n- Live app: (coming)\n- Demo video: (coming)\n- Article: (coming)\n\n## Status\nAdding talks works in demo mode: drop a deck or paste a draft, check the proposed segments, save. Building a talk for an invite is next. Live progress: [CHECKLIST.md](CHECKLIST.md). Plan: [docs/prd.md](docs/prd.md).\n\n## Prior work\nThe idea comes from a private note written in September 2026. Nothing from it was ever built or published.\n\n## License\nMIT. Fonts in `design/studio-mockup/Type/` are under the SIL Open Font License (see each OFL file).\n\nAI assisted. Human approved. Powered by NLP.\n"
+   "readme_head": "# Calliope Clew\n\nRemembers every talk you give, so the next one lands.\n\nBuilt for the AWS Builder Center \"Amplify Your Ideas\" hackathon. Work in progress.\n\n- Live app: (coming)\n- Demo video: (coming)\n- Article: (coming)\n\n## Status\nSign-in, export and the safety limits work, and a preview is deployed. Production and the demo video are next. Live progress: [CHECKLIST.md](CHECKLIST.md). Plan: [docs/prd.md](docs/prd.md).\n\n## Prior work\nThe idea comes from a private note written in September 2026. Nothing from it was ever built or published.\n\n## License\nMIT. Fonts in `design/studio-mockup/Type/` are under the SIL Open Font License (see each OFL file).\n\nAI assisted. Human approved. Powered by NLP.\n"
   },
   {
    "repo": "Clew-Labs",
    "created": "2026-05-02",
-   "pushed": "2026-12-31",
+   "pushed": "2027-01-01",
    "description": "Clew Labs is the editorial home for L. Cordero and the Clew Suite of AI-assisted developer tools. Tools that help systems explain themselves. From courtroom to codebase. Built static, deployed on Replit.",
    "homepage": "https://clewlabs.org/",
    "topics": [],
@@ -57,15 +57,15 @@
    "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
    "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
    "date": "2026-12-29",
-   "reactions": 129,
-   "comments": 71
+   "reactions": 151,
+   "comments": 81
   },
   {
    "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
    "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
    "date": "2026-12-24",
    "reactions": 86,
-   "comments": 44
+   "comments": 46
   }
  ]
 }
